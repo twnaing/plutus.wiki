@@ -11,7 +11,7 @@ config.to_prepare do
 end
 ```
 
-## Override PLutus controlle and set layout there
+## Override Plutus controller and set layout there
 
 - create `application_controller.rb` under `plutus` folder under `controllers` folder with the following content
 
